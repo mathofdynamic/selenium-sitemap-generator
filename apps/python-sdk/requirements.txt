@@ -1,7 +1,0 @@
-requests
-pytest
-python-dotenv
-websockets
-nest-asyncio
-pydantic
-aiohttp
